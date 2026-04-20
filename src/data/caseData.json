@@ -1,0 +1,231 @@
+{
+  "overview": {
+    "caseNumber": "CC-2024-001",
+    "title": "Operation Digital Shadow",
+    "description": "A sophisticated cybercrime investigation involving international data breaches, cryptocurrency laundering, and corporate espionage spanning multiple jurisdictions.",
+    "status": "Under Investigation",
+    "dateOpened": "2024-01-15",
+    "leadInvestigator": "Detective Sarah Chen",
+    "classification": "High Priority"
+  },
+  "incidents": [
+    {
+      "id": 1,
+      "title": "Initial Data Breach",
+      "date": "2024-01-12",
+      "location": "TechCorp Headquarters",
+      "severity": "High",
+      "description": "Unauthorized access to customer database containing 2.3 million records",
+      "evidence": ["breach-logs.pdf", "network-analysis.mp4", "witness-statement.mp3"]
+    },
+    {
+      "id": 2,
+      "title": "Cryptocurrency Transfer",
+      "date": "2024-01-18",
+      "location": "Digital Wallet: 1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2",
+      "severity": "Critical",
+      "description": "Large sum cryptocurrency transfer to offshore accounts",
+      "evidence": ["blockchain-trace.jpg", "wallet-analysis.pdf"]
+    },
+    {
+      "id": 3,
+      "title": "Corporate Infiltration",
+      "date": "2024-01-25",
+      "location": "Multiple Corporate Networks",
+      "severity": "High",
+      "description": "Evidence of insider access and data exfiltration",
+      "evidence": ["security-footage.mp4", "email-dump.pdf", "malware-sample.zip"]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-01-12",
+      "event": "Initial breach detected",
+      "type": "incident"
+    },
+    {
+      "date": "2024-01-15",
+      "event": "Case officially opened",
+      "type": "investigation"
+    },
+    {
+      "date": "2024-01-18",
+      "event": "Cryptocurrency movement traced",
+      "type": "discovery"
+    },
+    {
+      "date": "2024-01-25",
+      "event": "Inside connection confirmed",
+      "type": "breakthrough"
+    },
+    {
+      "date": "2024-02-01",
+      "event": "International cooperation initiated",
+      "type": "coordination"
+    }
+  ],
+  "profiles": {
+    "offenders": [
+      {
+        "id": 1,
+        "name": "Alex Martinez",
+        "alias": "CyberGhost",
+        "status": "Wanted",
+        "charges": ["Computer Fraud", "Money Laundering", "Identity Theft"],
+        "description": "Primary suspect in the cybercrime operation. Expert in social engineering and blockchain obfuscation.",
+        "lastKnownLocation": "Unknown"
+      }
+    ],
+    "victims": [
+      {
+        "id": 1,
+        "name": "TechCorp Industries",
+        "type": "Corporation",
+        "impact": "Data breach affecting 2.3M customers",
+        "losses": "$15.7 million in damages and remediation costs"
+      },
+      {
+        "id": 2,
+        "name": "Individual Customers",
+        "type": "Collective",
+        "impact": "Personal data exposure and identity theft risk",
+        "losses": "Ongoing monitoring and credit protection costs"
+      }
+    ],
+    "witnesses": [
+      {
+        "id": 1,
+        "name": "Emma Thompson",
+        "role": "IT Security Analyst",
+        "statement": "First to notice unusual network activity patterns",
+        "reliability": "High"
+      },
+      {
+        "id": 2,
+        "name": "Marcus Johnson",
+        "role": "Former Employee",
+        "statement": "Reported suspicious colleague behavior prior to incident",
+        "reliability": "Medium"
+      }
+    ]
+  },
+  "damage": {
+    "financial": {
+      "direct": 15700000,
+      "indirect": 8200000,
+      "total": 23900000
+    },
+    "affected": {
+      "individuals": 2300000,
+      "companies": 47,
+      "jurisdictions": 12
+    },
+    "categories": [
+      {
+        "type": "Data Loss",
+        "amount": 8500000,
+        "description": "Customer personal information and payment data"
+      },
+      {
+        "type": "System Remediation",
+        "amount": 4200000,
+        "description": "Security upgrades and system rebuilding"
+      },
+      {
+        "type": "Legal & Compliance",
+        "amount": 3000000,
+        "description": "Regulatory fines and legal proceedings"
+      },
+      {
+        "type": "Business Disruption",
+        "amount": 8200000,
+        "description": "Lost revenue and operational downtime"
+      }
+    ]
+  },
+  "laws": [
+    {
+      "title": "Computer Fraud and Abuse Act (CFAA)",
+      "code": "18 U.S.C. § 1030",
+      "description": "Federal law prohibiting unauthorized computer access",
+      "penalty": "Up to 20 years imprisonment"
+    },
+    {
+      "title": "Wire Fraud Act",
+      "code": "18 U.S.C. § 1343",
+      "description": "Criminally prohibits schemes to defraud using wire communications",
+      "penalty": "Up to 20 years imprisonment"
+    },
+    {
+      "title": "Money Laundering Control Act",
+      "code": "18 U.S.C. § 1956",
+      "description": "Prohibits financial transactions with criminal proceeds",
+      "penalty": "Up to 20 years imprisonment"
+    },
+    {
+      "title": "Identity Theft and Assumption Deterrence Act",
+      "code": "18 U.S.C. § 1028A",
+      "description": "Aggravated identity theft in relation to felony violations",
+      "penalty": "Mandatory 2-year consecutive sentence"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Digital Forensics Analysis",
+      "description": "Comprehensive analysis of seized digital devices and network logs",
+      "media": {
+        "type": "image",
+        "url": "https://images.pexels.com/photos/5380664/pexels-photo-5380664.jpeg?auto=compress&cs=tinysrgb&w=800"
+      },
+      "protocols": [
+        "Device imaging completed using write-blocking hardware",
+        "Chain of custody maintained throughout process",
+        "Hash verification performed on all evidence"
+      ],
+      "logs": [
+        "2024-01-16: Evidence collection initiated",
+        "2024-01-20: Preliminary analysis completed",
+        "2024-01-28: Advanced recovery techniques applied"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Network Traffic Analysis",
+      "description": "Deep packet inspection and traffic flow analysis",
+      "media": {
+        "type": "video",
+        "url": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4"
+      },
+      "protocols": [
+        "Mirror port configured for traffic capture",
+        "Real-time monitoring established",
+        "Anomaly detection algorithms deployed"
+      ],
+      "logs": [
+        "2024-01-13: Monitoring systems activated",
+        "2024-01-17: Suspicious patterns identified",
+        "2024-01-22: Attack vectors mapped"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Audio Evidence Processing",
+      "description": "Voice analysis and communication intercepts",
+      "media": {
+        "type": "audio",
+        "url": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav"
+      },
+      "protocols": [
+        "High-quality recording equipment utilized",
+        "Voice recognition software applied",
+        "Background noise filtering performed"
+      ],
+      "logs": [
+        "2024-01-19: Communication intercepts authorized",
+        "2024-01-24: Voice patterns analyzed",
+        "2024-01-30: Transcription completed"
+      ]
+    }
+  ]
+}
